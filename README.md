@@ -1,7 +1,7 @@
 <table>
 <tr>
 <td width="200" valign="top">
-<img src="images/portrait-760.jpg" alt="Portrait of Ali Nadeer Ezbayel" width="180">
+
 </td>
 <td valign="top">
 
