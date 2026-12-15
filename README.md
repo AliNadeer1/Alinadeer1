@@ -1,9 +1,3 @@
-<table>
-<tr>
-<td width="200" valign="top">
-
-</td>
-<td valign="top">
 
 # Ali Nadeer Ezbayel
 
